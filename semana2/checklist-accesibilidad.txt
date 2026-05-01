@@ -1,35 +1,35 @@
 Checklist de accesibilidad – Formulario Participa
 
-Nombre del estudiante:
-Fecha:
-Nombre de la rama:
+Nombre del estudiante: Valery Masmela
+Fecha: 01/05/2026
+Nombre de la rama: valery_masmela
 
 1. ¿El formulario tiene un título claro?
-Respuesta:
+Respuesta: Sí, "Formulario Participa" es un título claro que indica el propósito principal.
 
 2. ¿El formulario explica para qué se usará la información?
-Respuesta:
+Respuesta: Sí, indica que será usada únicamente con fines de participación y organización comunitaria.
 
 3. ¿Cada campo tiene un label o etiqueta visible?
-Respuesta:
+Respuesta: Sí, todos los campos de entrada tienen su etiqueta (label) asociada mediante el atributo 'for'.
 
 4. ¿El lenguaje usado es sencillo y comprensible?
-Respuesta:
+Respuesta: Sí, las instrucciones y etiquetas utilizan un lenguaje directo y fácil de entender para cualquier usuario.
 
 5. ¿El formulario evita pedir datos innecesarios?
-Respuesta:
+Respuesta: Sí, pide lo esencial: nombre y propuesta. El dato de contacto es totalmente opcional.
 
 6. ¿El campo principal permite escribir una propuesta o mensaje de forma clara?
-Respuesta:
+Respuesta: Sí, utiliza un elemento textarea que permite escribir mensajes largos cómodamente.
 
 7. ¿El formulario incluye una casilla o mensaje de consentimiento?
-Respuesta:
+Respuesta: Sí, incluye un checkbox para aceptar el uso de la información recopilada.
 
 8. ¿El botón de envío tiene un texto claro?
-Respuesta:
+Respuesta: Sí, "Enviar participación" deja clara la acción que el usuario va a realizar.
 
 9. ¿La página se puede leer con facilidad?
-Respuesta:
+Respuesta: Sí, la estructura y el diseño permiten una lectura cómoda.
 
 10. ¿Qué mejorarías del formulario para que más personas puedan usarlo?
-Respuesta:
+Respuesta: Le agregaría validaciones HTML (como atributos "required" y "aria-required") para que los lectores de pantalla notifiquen qué campos son obligatorios, y ajustaría el contraste de los colores en el CSS.

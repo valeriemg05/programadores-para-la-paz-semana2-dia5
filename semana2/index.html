@@ -24,7 +24,9 @@
             type="text" 
             id="nombre" 
             name="nombre" 
-            placeholder="Escribe tu nombre">
+            placeholder="Escribe tu nombre"
+            required 
+            aria-required="true">
         </div>
 
         <div class="campo">
@@ -32,7 +34,9 @@
           <textarea 
             id="propuesta" 
             name="propuesta" 
-            placeholder="Escribe tu propuesta para la comunidad"></textarea>
+            placeholder="Escribe tu propuesta para la comunidad"
+            required 
+            aria-required="true"></textarea>
         </div>
 
         <div class="campo">
@@ -46,7 +50,7 @@
 
         <div class="campo">
           <label>
-            <input type="checkbox" name="consentimiento">
+            <input type="checkbox" name="consentimiento" required aria-required="true">
             Acepto que mi información sea usada únicamente para fines de participación comunitaria.
           </label>
         </div>
